@@ -18,11 +18,5 @@ and when does the continuous SDE model stop being valid?
 - Monte Carlo check: simulated mean escape ≈ 7.3×10³ vs. 7.4×10³ predicted.
 - The model fails as ηλ_max → 2.
 
-## Contents / Reproduce
-(same layout as above; `python code/mc_escape.py`)
-
 ## Limitations
 1D hand-built example; no experiments on real networks; Gaussian noise assumed.
-
-## Licence
-Text and figures: CC BY 4.0. Code: MIT.
